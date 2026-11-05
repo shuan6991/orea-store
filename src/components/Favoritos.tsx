@@ -9,6 +9,7 @@ import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
 
+
 export default function ProductosDestacados() {
   return (
     <div className="space-y-5">
@@ -26,26 +27,33 @@ export default function ProductosDestacados() {
         </motion.h2>
       </div>
 
-      <div className="px-10">
-
+      <div>
         <div className='flex justify-end gap-3'>
-          <button className="custom-prev  -translate-y-1/2 z-10 bg-gray-100 p-2 rounded-full shadow-md text-gray-700 hover:bg-gray-100 transition-colors cursor-pointer">
+          <motion.button
+            className="custom-prev  -translate-y-1/2 z-10 bg-gray-100  p-2 rounded-full shadow-md text-gray-700 cursor-pointer"
+            whileHover={{ backgroundColor: '#111827', color: "#ffffff" }}
+            transition={{ duration: .5 }}
+          >
             <FiChevronLeft size={24} />
-          </button>
+          </motion.button>
 
-          <button className="custom-next  -translate-y-1/2 z-10 bg-gray-100 p-2 rounded-full shadow-md text-gray-700 hover:bg-gray-100 transition-colors cursor-pointer">
+          <motion.button
+            className="custom-next  -translate-y-1/2 z-10 bg-gray-100 p-2 rounded-full shadow-md text-gray-700 cursor-pointer"
+            whileHover={{ backgroundColor: '#111827', color: "#ffffff" }}
+            transition={{ duration: .5 }}
+          >
             <FiChevronRight size={24} />
-          </button>
+          </motion.button>
         </div>
 
 
         <Swiper
           modules={[Navigation, Pagination, Autoplay]}
-          spaceBetween={30}
+          spaceBetween={10}
           slidesPerView={5}
           loop={true}
           autoplay={{
-            delay: 3000,                  
+            delay: 3000,
             disableOnInteraction: false
           }}
           navigation={{
@@ -64,10 +72,7 @@ export default function ProductosDestacados() {
             </SwiperSlide>
           ))}
         </Swiper>
-
       </div>
-
-
       <div className="custom-pagination flex justify-center mt-4 gap-2"></div>
     </div>
   )

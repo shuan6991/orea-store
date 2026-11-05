@@ -97,7 +97,7 @@ export default function Form() {
                     <input
                         type="email"
                         className="w-full p-2 border border-white rounded-lg text-white"
-                        placeholder="Tu whatsapp"
+                        placeholder="Tu Email"
                         name="email"
                         id="email"
                         value={person.email}

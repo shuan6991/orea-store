@@ -2,6 +2,7 @@ import { FiArrowRight } from 'react-icons/fi'
 import { categories } from '../db/categories'
 import CategoriesDetails from './CategoriesDetails'
 import { motion } from 'motion/react'
+import { Link } from 'react-router-dom'
 
 export default function
   () {
@@ -18,9 +19,12 @@ export default function
           className="text-3xl md:text-5xl font-hero">Encuentra tu estilo
         </motion.h2>
 
-        <a className="mt-2 text-sm uppercase flex gap-2 items-center" href="#">
-          Ver todas  <FiArrowRight />
-        </a>
+        <Link to="/todas">
+          <a className="mt-2 text-sm uppercase flex gap-2 items-center" href="#">
+            Ver todas  <FiArrowRight />
+          </a>
+        </Link>
+
 
       </div>
 

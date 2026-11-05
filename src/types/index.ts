@@ -1,7 +1,8 @@
 export type Category={
     id: number
     name: string
-    img: string
+    img: string,
+    slug: string
 }
 
 
