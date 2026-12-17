@@ -1,8 +1,8 @@
 import type { Favorito } from "../types"
 
 export type BisuteriaActions =
-{type:'modal', payload:{img:Favorito['img']}}|
-{type:'clos-modal'}
+    { type: 'modal', payload: { img: Favorito['img'] } } |
+    { type: 'clos-modal' }
 
 
 export type BisuteriaState = {
@@ -11,19 +11,20 @@ export type BisuteriaState = {
 }
 
 
-export const initialState : BisuteriaState = {
+export const initialState: BisuteriaState = {
     modal: false,
-    imgSelected:''
+    imgSelected: ''
 }
 
 
 export const bisuteriaReducer = (
     state: BisuteriaState = initialState,
     action: BisuteriaActions
-)=>{
+) => {
 
-    if(action.type === 'modal'){
-        return{
+    if (action.type === 'modal') {
+
+        return {
             ...state,
             modal: true,
             imgSelected: action.payload.img
@@ -31,10 +32,12 @@ export const bisuteriaReducer = (
     }
 
 
-    if(action.type === 'clos-modal'){
-        return{
+    if (action.type === 'clos-modal') {
+        return {
             ...state,
-            modal: false
+            modal: false,
+            imgSelected: ''
+
         }
     }
 
